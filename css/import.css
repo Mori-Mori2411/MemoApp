@@ -1,0 +1,8 @@
+/* 取り込み: 追加リンク・貼り付けの確認画面 */
+.import-text{width:100%;height:min(260px,40dvh);border:1px solid var(--line);border-radius:10px;padding:10px 12px;font-size:16px;line-height:1.6;background:var(--bg);resize:vertical}
+.import-text:focus{border-color:var(--accent)}
+.import-info{margin:10px 0 0;font-size:13px;color:var(--muted);overflow-wrap:anywhere}
+.import-warn{margin-top:12px;padding:12px;border:1px solid var(--line);border-radius:10px;font-size:13.5px}
+.import-warn .ghost{display:block;margin-top:8px}
+.import-warn[hidden]{display:none}
+.modal .primary:disabled{opacity:.45;cursor:default}
